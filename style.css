@@ -1,0 +1,26 @@
+.container{
+    width: 100%;
+    display: grid;
+    background-color: blue;
+    gap: 20px ;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+.btn{
+    border-radius: 20px;
+    color: black;
+    background: lightseagreen;
+
+}
+.btn:hover{
+   background-color: rgb(6, 6, 76);
+   color: white;
+}
+@media(max-width:720px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+.btn{
+     background: rgb(255, 4, 4);
+     height: 60px;
+}
+}
